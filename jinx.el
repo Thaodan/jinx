@@ -282,7 +282,7 @@ of a buffer.  Write a custom predicate instead, see `jinx--predicates'."
 ;;;; Internal variables
 
 (defvar jinx--compile-flags
-  '("-I." "-O2" "-Wall" "-Wextra" "-fPIC" "-shared")
+  '("-I." "-O2" "-Wall" "-Wextra" "-fPIC" "-shared -fvisibility=hidden")
   "List of compile flags passed to the C compiler.")
 
 (defvar jinx--reschedule-hooks
